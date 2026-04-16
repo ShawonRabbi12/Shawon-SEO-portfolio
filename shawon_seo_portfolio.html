@@ -1,0 +1,176 @@
+
+<h2 class="sr-only">Shawon's personal SEO portfolio website preview with hero, about, skills, services, and contact sections.</h2>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&family=DM+Sans:wght@300;400;500&display=swap');
+*{box-sizing:border-box;margin:0;padding:0;}
+.site{font-family:'DM Sans',sans-serif;color:var(--color-text-primary);background:var(--color-background-primary);}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:18px 40px;border-bottom:0.5px solid var(--color-border-tertiary);}
+.nav-logo{font-family:'Playfair Display',serif;font-size:20px;font-weight:400;}
+.nav-logo span{color:#1D9E75;}
+.nav-links{display:flex;gap:24px;}
+.nav-links a{font-size:13px;color:var(--color-text-secondary);text-decoration:none;cursor:pointer;}
+.nav-links a:hover{color:var(--color-text-primary);}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:0;min-height:380px;}
+.hero-left{padding:60px 40px;display:flex;flex-direction:column;justify-content:center;}
+.hero-tag{display:inline-block;background:#E1F5EE;color:#0F6E56;font-size:11px;font-weight:500;padding:5px 12px;border-radius:20px;margin-bottom:20px;letter-spacing:0.04em;}
+.hero-left h1{font-family:'Playfair Display',serif;font-size:42px;font-weight:400;line-height:1.2;margin-bottom:16px;}
+.hero-left h1 em{font-style:italic;color:#1D9E75;}
+.hero-left p{font-size:14px;color:var(--color-text-secondary);line-height:1.8;max-width:360px;margin-bottom:28px;}
+.hero-btns{display:flex;gap:12px;}
+.btn-primary{background:#1D9E75;color:#fff;border:none;padding:11px 24px;border-radius:8px;font-size:13px;font-weight:500;cursor:pointer;font-family:'DM Sans',sans-serif;}
+.btn-outline{background:transparent;color:var(--color-text-primary);border:0.5px solid var(--color-border-secondary);padding:11px 24px;border-radius:8px;font-size:13px;cursor:pointer;font-family:'DM Sans',sans-serif;}
+.hero-right{background:#E1F5EE;display:flex;align-items:center;justify-content:center;padding:40px;}
+.avatar-wrap{text-align:center;}
+.avatar{width:120px;height:120px;border-radius:50%;background:#1D9E75;display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:38px;color:#fff;margin:0 auto 16px;}
+.avatar-name{font-size:16px;font-weight:500;margin-bottom:4px;}
+.avatar-sub{font-size:12px;color:#0F6E56;}
+.stats-row{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:0.5px solid var(--color-border-tertiary);border-bottom:0.5px solid var(--color-border-tertiary);}
+.stat{padding:24px 40px;border-right:0.5px solid var(--color-border-tertiary);}
+.stat:last-child{border-right:none;}
+.stat-num{font-family:'Playfair Display',serif;font-size:28px;font-weight:400;color:#1D9E75;margin-bottom:4px;}
+.stat-label{font-size:12px;color:var(--color-text-secondary);}
+.section{padding:48px 40px;}
+.section-tag{font-size:11px;color:#1D9E75;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;margin-bottom:10px;}
+.section h2{font-family:'Playfair Display',serif;font-size:26px;font-weight:400;margin-bottom:20px;}
+.skills-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-top:8px;}
+.skill-card{background:var(--color-background-secondary);border-radius:10px;padding:16px;}
+.skill-icon{width:32px;height:32px;border-radius:8px;background:#E1F5EE;display:flex;align-items:center;justify-content:center;margin-bottom:10px;}
+.skill-icon svg{width:16px;height:16px;}
+.skill-name{font-size:13px;font-weight:500;margin-bottom:4px;}
+.skill-desc{font-size:11px;color:var(--color-text-secondary);line-height:1.5;}
+.services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;}
+.service-card{background:var(--color-background-primary);border:0.5px solid var(--color-border-tertiary);border-radius:12px;padding:20px;}
+.service-num{font-family:'Playfair Display',serif;font-size:28px;color:#9FE1CB;margin-bottom:10px;}
+.service-title{font-size:14px;font-weight:500;margin-bottom:6px;}
+.service-desc{font-size:12px;color:var(--color-text-secondary);line-height:1.6;}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start;}
+.about-text{font-size:14px;color:var(--color-text-secondary);line-height:1.8;}
+.about-list{list-style:none;margin-top:16px;}
+.about-list li{font-size:13px;padding:8px 0;border-bottom:0.5px solid var(--color-border-tertiary);display:flex;gap:8px;align-items:center;color:var(--color-text-secondary);}
+.about-list li::before{content:'';display:block;width:6px;height:6px;border-radius:50%;background:#1D9E75;flex-shrink:0;}
+.contact-box{background:#0F6E56;border-radius:16px;padding:40px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:20px;}
+.contact-box h2{font-family:'Playfair Display',serif;font-size:26px;font-weight:400;color:#fff;}
+.contact-box p{font-size:13px;color:#9FE1CB;margin-top:6px;}
+.btn-white{background:#fff;color:#0F6E56;border:none;padding:12px 28px;border-radius:8px;font-size:13px;font-weight:500;cursor:pointer;font-family:'DM Sans',sans-serif;}
+.footer{padding:20px 40px;border-top:0.5px solid var(--color-border-tertiary);display:flex;justify-content:space-between;align-items:center;}
+.footer-text{font-size:12px;color:var(--color-text-secondary);}
+</style>
+
+<div class="site">
+  <nav class="nav">
+    <div class="nav-logo">Shawon<span>.</span></div>
+    <div class="nav-links">
+      <a>About</a>
+      <a>Skills</a>
+      <a>Services</a>
+      <a>Contact</a>
+    </div>
+  </nav>
+
+  <div class="hero">
+    <div class="hero-left">
+      <div class="hero-tag">Available for work</div>
+      <h1>Hi, I'm Shawon —<br><em>SEO Specialist</em><br>& Growth Strategist</h1>
+      <p>I help businesses climb search rankings, drive organic traffic, and build a strong digital presence from the ground up.</p>
+      <div class="hero-btns">
+        <button class="btn-primary" onclick="sendPrompt('Write a professional bio for Shawon, an SEO fresher, for a portfolio website')">Get in touch</button>
+        <button class="btn-outline">View my work</button>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="avatar-wrap">
+        <div class="avatar">S</div>
+        <div class="avatar-name">Shawon</div>
+        <div class="avatar-sub">SEO Fresher &amp; Digital Marketer</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="stats-row">
+    <div class="stat"><div class="stat-num">10+</div><div class="stat-label">Projects completed</div></div>
+    <div class="stat"><div class="stat-num">5+</div><div class="stat-label">Happy clients</div></div>
+    <div class="stat"><div class="stat-num">100%</div><div class="stat-label">Dedication</div></div>
+  </div>
+
+  <div class="section">
+    <div class="section-tag">What I know</div>
+    <h2>Core SEO skills</h2>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <div class="skill-icon"><svg viewBox="0 0 16 16" fill="none"><circle cx="7" cy="7" r="5" stroke="#1D9E75" stroke-width="1.5"/><path d="M11 11l3 3" stroke="#1D9E75" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+        <div class="skill-name">Keyword research</div>
+        <div class="skill-desc">Finding the right terms to target for maximum organic reach</div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon"><svg viewBox="0 0 16 16" fill="none"><rect x="2" y="2" width="12" height="12" rx="2" stroke="#1D9E75" stroke-width="1.5"/><path d="M5 8h6M5 5h3M5 11h4" stroke="#1D9E75" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+        <div class="skill-name">On-page SEO</div>
+        <div class="skill-desc">Optimising titles, meta tags, headings, and content structure</div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon"><svg viewBox="0 0 16 16" fill="none"><path d="M2 14l4-4m0 0l3-3m-3 3l3-3m0 0l4-4" stroke="#1D9E75" stroke-width="1.5" stroke-linecap="round"/><circle cx="12" cy="4" r="2" stroke="#1D9E75" stroke-width="1.5"/></svg></div>
+        <div class="skill-name">Link building</div>
+        <div class="skill-desc">Building quality backlinks to improve domain authority</div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon"><svg viewBox="0 0 16 16" fill="none"><path d="M2 12l3-4 3 2 3-5 3 3" stroke="#1D9E75" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div class="skill-name">SEO analytics</div>
+        <div class="skill-desc">Google Analytics &amp; Search Console reporting and insights</div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon"><svg viewBox="0 0 16 16" fill="none"><rect x="1" y="4" width="14" height="9" rx="2" stroke="#1D9E75" stroke-width="1.5"/><path d="M5 4V3a3 3 0 016 0v1" stroke="#1D9E75" stroke-width="1.5"/></svg></div>
+        <div class="skill-name">Technical SEO</div>
+        <div class="skill-desc">Site speed, crawlability, sitemaps, and schema markup</div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon"><svg viewBox="0 0 16 16" fill="none"><path d="M8 2v12M2 8h12" stroke="#1D9E75" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+        <div class="skill-name">Content strategy</div>
+        <div class="skill-desc">Planning SEO-friendly content that attracts and converts</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section" style="background:var(--color-background-secondary);padding-top:48px;padding-bottom:48px;">
+    <div class="section-tag">What I offer</div>
+    <h2>Services</h2>
+    <div class="services-grid">
+      <div class="service-card"><div class="service-num">01</div><div class="service-title">SEO audit</div><div class="service-desc">A full review of your website to uncover issues affecting your search rankings and traffic.</div></div>
+      <div class="service-card"><div class="service-num">02</div><div class="service-title">Keyword strategy</div><div class="service-desc">In-depth research to find high-value keywords tailored to your niche and audience.</div></div>
+      <div class="service-card"><div class="service-num">03</div><div class="service-title">On-page optimisation</div><div class="service-desc">Hands-on improvements to your pages — content, metadata, structure, and internal links.</div></div>
+      <div class="service-card"><div class="service-num">04</div><div class="service-title">Monthly SEO reports</div><div class="service-desc">Clear, jargon-free reports tracking rankings, traffic growth, and next steps.</div></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="about-grid">
+      <div>
+        <div class="section-tag">About me</div>
+        <h2>A passionate SEO fresher</h2>
+        <p class="about-text">I'm Shawon, an enthusiastic SEO specialist just starting my professional journey. I've spent time honing my skills through self-study, practice projects, and staying up to date with the ever-changing world of search. I bring fresh ideas, a hunger to learn, and genuine care for every project I take on.</p>
+      </div>
+      <div>
+        <ul class="about-list">
+          <li>Strong foundation in Google Search Console &amp; Analytics</li>
+          <li>Familiar with tools like Ahrefs, SEMrush, and Ubersuggest</li>
+          <li>Understanding of HTML basics for technical SEO</li>
+          <li>Comfortable with WordPress and on-page editing</li>
+          <li>Eager to grow and take on new challenges</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="contact-box">
+      <div>
+        <h2>Let's work together</h2>
+        <p>Open to freelance projects, internships, and full-time roles</p>
+      </div>
+      <button class="btn-white" onclick="sendPrompt('Help me write a contact section and professional email template for Shawon\'s SEO portfolio')">Get in touch ↗</button>
+    </div>
+  </div>
+
+  <div class="footer">
+    <div class="footer-text">© 2026 Shawon. All rights reserved.</div>
+    <div class="footer-text">SEO Specialist · Bangladesh</div>
+  </div>
+</div>
